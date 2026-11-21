@@ -1,25 +1,136 @@
-# Hi there, I'm Hazem Hisham 👋
-### Senior Software Engineer | Frontend Architecture & Next.js Specialist
+<h1 align="center">Hi 👋, I'm Hazem Hisham</h1>
 
-Results-driven Senior Software Engineer with **8+ years of experience** specializing in Frontend Architecture, Design Systems, and Enterprise Digital Banking Platforms. Currently expanding technical scope into Backend Engineering (Node.js, NestJS, PostgreSQL).
+<h3 align="center">Senior Software Engineer | Frontend Architecture | FinTech | Next.js Specialist</h3>
 
----
+<p align="center">
+  Building scalable digital products, enterprise design systems, and high-performance web applications.
+</p>
 
-### 🚀 Core Technologies & Tools
-- **Frontend Architecture:** Next.js (App Router), React.js, Angular, TypeScript
-- **State & UI Systems:** Zustand, Redux Toolkit, Tailwind CSS, Storybook, WCAG/ARIA Accessibility
-- **Backend Expansion:** Node.js, NestJS, PostgreSQL, Drizzle ORM, RESTful APIs
-- **Tooling & Standards:** Webpack, Vite, OWASP Security, Jest, Cypress, CI/CD
-
----
-
-### 💼 Featured Focus Areas
-- 🏦 **FinTech & Digital Banking Systems:** Building high-security, accessible financial UIs.
-- 🎨 **Enterprise Design Systems:** Engineering scalable, reusable component libraries.
-- 🌐 **Global Relocation:** Open to opportunities offering relocation to **Canada & Germany**.
+<p align="center">
+  <a href="https://linkedin.com/in/hazemhishamelshorbagy">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:hazem.frontend@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-### 📫 Connect with Me
-- **LinkedIn:** [linkedin.com/in/hazemhishamelshorbagy](https://linkedin.com/in/hazemhishamelshorbagy)
-- **Email:** hazem.frontend@gmail.com
+## 👨‍💻 About Me
+
+I'm a Senior Software Engineer with **8+ years of experience** building scalable web applications and enterprise digital products across FinTech, Digital Banking, E-commerce, and Government sectors.
+
+My expertise lies in frontend architecture, React, Next.js, TypeScript, and engineering reusable design systems that improve development efficiency and product quality.
+
+Throughout my career, I've worked with cross-functional teams to deliver production-grade applications serving hundreds of thousands of users, with a strong focus on performance, accessibility, maintainability, and user experience.
+
+I'm also expanding my engineering capabilities toward **Full-Stack FinTech Development**, working with Node.js, NestJS, PostgreSQL, and Prisma.
+
+### 🚀 Career Highlights
+
+- 🌍 Delivered **50+ digital products** serving over **1M+ users**.
+- 🏗️ Architected enterprise Design Systems with **60+ reusable Storybook components**.
+- 📉 Reduced UI defects by **30%** through component standardization.
+- ⚡ Improved Core Web Vitals, reducing LCP from **3.8s to 2.2s**.
+- 👨‍🏫 Mentored **12+ engineers** through technical guidance and code reviews.
+- 🏦 Built digital experiences within regulated banking environments.
+- 🌐 Experienced in bilingual applications supporting Arabic RTL and English LTR.
+
+---
+
+## 🛠️ Technical Skills
+
+### Frontend Engineering
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,sass" />
+</p>
+
+### State Management & UI Architecture
+<p>
+  <img src="https://skillicons.dev/icons?i=redux,tailwind,materialui" />
+</p>
+
+- Zustand
+- TanStack Query
+- Redux Toolkit
+- Storybook
+- Design Systems & Component Libraries
+- WCAG / ARIA Accessibility
+- RTL / LTR Architecture
+
+### Backend Engineering
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,prisma" />
+</p>
+
+- Node.js & NestJS
+- Express.js
+- PostgreSQL
+- Prisma ORM
+- RESTful APIs
+- Database Design
+
+### Tools & Engineering Practices
+<p>
+  <img src="https://skillicons.dev/icons?i=git,docker,webpack,vite,jest,github,figma" />
+</p>
+
+- CI/CD & Agile Development
+- Jest & React Testing Library
+- Playwright
+- Web Performance Optimization
+- SEO & Core Web Vitals
+- Accessibility Standards
+
+---
+
+## 🎯 Current Engineering Focus
+
+I'm continuously expanding my engineering scope beyond frontend development.
+
+My current learning and development interests include:
+
+- **Backend Architecture:** Building scalable services with Node.js and NestJS.
+- **Database Engineering:** PostgreSQL, relational database design, and Prisma.
+- **FinTech Engineering:** Understanding financial systems, transaction processing, and reliable backend architectures.
+- **System Design:** Designing maintainable, scalable, and resilient software systems.
+- **AI & Automation:** Exploring practical applications of AI in software engineering and financial technology.
+
+---
+
+## 💼 Professional Experience
+
+| Company | Role | Period |
+|---|---|---|
+| Boubyan Digital Factory | Senior Frontend Engineer – FinTech | 2024 – Present |
+| 2P Perfect Presentation | Senior Frontend Engineer | 2020 – 2024 |
+| Wakty | Senior Frontend Developer | 2019 |
+| Designs Agency | Senior UI Engineer | 2017 – 2019 |
+| Shift E-Business GmbH | UI Developer | 2016 – 2017 |
+
+---
+
+## 🌍 Let's Connect
+
+I'm interested in opportunities involving:
+
+- Senior Frontend Engineering
+- Frontend Architecture & Technical Leadership
+- FinTech & Digital Banking
+- Design Systems & Engineering Platforms
+- Full-Stack Engineering Growth
+
+Open to international opportunities, remote/hybrid positions, and relocation.
+
+📍 Cairo, Egypt
+
+📧 **Email:** hazem.frontend@gmail.com
+
+💼 **LinkedIn:** [linkedin.com/in/hazemhishamelshorbagy](https://linkedin.com/in/hazemhishamelshorbagy)
+
+---
+
+<p align="center">
+  <i>Building software that scales, systems that last, and experiences people love.</i>
+</p>
