@@ -41,25 +41,38 @@ I'm also expanding my engineering capabilities toward **Full-Stack FinTech Devel
 
 ## 🛠️ Technical Skills
 
-### Frontend Engineering
+### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css,sass" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,sass,tailwind" />
 </p>
 
-### State Management & UI Architecture
-<p>
-  <img src="https://skillicons.dev/icons?i=redux,tailwind,materialui" />
-</p>
+- React, Next.js, TypeScript, JavaScript (ES6+)
+- HTML5, CSS3 / Sass, Tailwind CSS
 
+### State & Data
 - Zustand
 - TanStack Query
-- Redux Toolkit
-- Storybook
-- Design Systems & Component Libraries
-- WCAG / ARIA Accessibility
-- RTL / LTR Architecture
+- RESTful APIs
+- Headless CMS
 
-### Backend Engineering
+### UI Architecture
+<p>
+  <img src="https://skillicons.dev/icons?i=materialui" />
+</p>
+
+- Design Systems & Component Libraries
+- Storybook
+- Material UI
+- RTL / LTR Layouts
+
+### Quality
+- WCAG / ARIA Accessibility
+- Core Web Vitals & Web Performance
+- SEO
+- Jest & React Testing Library
+- Playwright
+
+### Backend (working knowledge)
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,prisma" />
 </p>
@@ -68,20 +81,16 @@ I'm also expanding my engineering capabilities toward **Full-Stack FinTech Devel
 - Express.js
 - PostgreSQL
 - Prisma ORM
-- RESTful APIs
-- Database Design
 
-### Tools & Engineering Practices
+### Tools & Practices
 <p>
-  <img src="https://skillicons.dev/icons?i=git,docker,webpack,vite,jest,github,figma" />
+  <img src="https://skillicons.dev/icons?i=git,docker,figma" />
 </p>
 
-- CI/CD & Agile Development
-- Jest & React Testing Library
-- Playwright
-- Web Performance Optimization
-- SEO & Core Web Vitals
-- Accessibility Standards
+- Git, CI/CD, Docker
+- Agile / Scrum, Jira
+- Figma handoff
+- Code review
 
 ---
 
