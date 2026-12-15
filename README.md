@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Hazem Hisham</h1>
 
-<h3 align="center">Senior Software Engineer | Frontend Architecture | FinTech | Next.js Specialist</h3>
+<h3 align="center">Senior Frontend Engineer | Frontend Architecture | FinTech | Next.js Specialist</h3>
 
 <p align="center">
   Building scalable digital products, enterprise design systems, and high-performance web applications.
@@ -19,11 +19,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a Senior Software Engineer with **8+ years of experience** building scalable web applications and enterprise digital products across FinTech, Digital Banking, E-commerce, and Government sectors.
+I'm a Senior Frontend Engineer with **8+ years of experience** building scalable web applications and enterprise digital products across FinTech, Digital Banking, E-commerce, and Government sectors.
 
 My expertise lies in frontend architecture, React, Next.js, TypeScript, and engineering reusable design systems that improve development efficiency and product quality.
 
-Throughout my career, I've worked with cross-functional teams to deliver production-grade applications serving hundreds of thousands of users, with a strong focus on performance, accessibility, maintainability, and user experience.
+Throughout my career, I've worked with cross-functional teams to deliver production-grade applications serving 1M+ users, with a strong focus on performance, accessibility, maintainability, and user experience.
 
 I'm also expanding my engineering capabilities toward **Full-Stack FinTech Development**, working with Node.js, NestJS, PostgreSQL, and Prisma.
 
